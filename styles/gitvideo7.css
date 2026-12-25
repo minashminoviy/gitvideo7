@@ -71,14 +71,36 @@ animation: 20s in-out infinite;
     100% { color: lawngreen; letter-spacing: 2px; }
 }
 .videlk{color: greenyellow;}  
-main{margin: 1rem;}   
-.mx-auto{
+main{margin: 1rem;}
+#mx-auto{
+height: 7%;
 color: wheat;
 position: absolute; 
 bottom: 0;
 align-items: center;
-justify-content: center;
+justify-content: space-between;
 align-self: stretch;
+font-family: 'AmadeusAP';
+}
+#mx-auto button{
+animation: 21s anknp infinite;
+margin-left: .1rem;
+letter-spacing: 2px;
+width: 13rem;
+}
+@keyframes anknp {
+0% { color: whitesmoke; letter-spacing: 2px; }
+25% { color: orange; letter-spacing: 4px; }
+50% { color: black; letter-spacing: 7px; }
+75% { color: greenyellow; letter-spacing: 4px; }
+100% { color: whitesmoke; letter-spacing: 2px; }
+}
+@keyframes anknp2 {
+0% { color: whitesmoke; }
+25% { color: orange; }
+50% { color: black; }
+75% { color: greenyellow; }
+100% { color: whitesmoke; }
 }
 #myNav1, #myNav2, #myNav3{background-color: rgb(10, 1, 36);
 color: wheat;

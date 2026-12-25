@@ -4,6 +4,7 @@ let title = document.querySelector('.main-video .title');
 listVideo.forEach(video =>{
     video.onclick = () =>{ 
 		document.getElementById("zapoln").style.display = "none";
+		document.getElementById("mx-auto").style.display = "none";
 		document.getElementById("pokaz").style.display = "block";
 		listVideo.forEach(vid => vid.classList.remove('active'));
 		video.classList.add('active');
@@ -18,10 +19,12 @@ listVideo.forEach(video =>{
 
 function ubrat(){
 	document.getElementById("pokaz").style.display = "none";
+	document.getElementById("mx-auto").style.display = "block";
 	document.getElementById("zapoln").style.display = "block";
 }
 function vernut(){
 	document.getElementById("pokaz").style.display = "block";
+	document.getElementById("mx-auto").style.display = "none";
 	document.getElementById("zapoln").style.display = "none";
 }
 
